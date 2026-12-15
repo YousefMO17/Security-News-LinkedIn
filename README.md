@@ -1,0 +1,11 @@
+# Security News Explained
+
+One real piece of news from **Cloud**, **Security** or **Cloud Security**, explained in plain Egyptian Arabic so anyone can understand it, even without a technical background.
+
+Each post is the one I publish on LinkedIn that day, with a link to the original news source.
+
+## Posts
+
+| Date | Topic | Post |
+|------|-------|------|
+| 2026-12-15 | Cloud Security | [Amazon Defect Detection Application: trusting users who say they're admin](posts/2026/2026-12-15-aws-defect-detection.md) |
