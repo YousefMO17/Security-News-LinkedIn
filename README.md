@@ -9,3 +9,4 @@ Each post is the one I publish on LinkedIn that day, with a link to the original
 | Date | Topic | Post |
 |------|-------|------|
 | 2026-12-15 | Cloud Security | [Amazon Defect Detection Application: trusting users who say they're admin](posts/2026/2026-12-15-aws-defect-detection.md) |
+| 2026-12-16 | Cloud | [Microsoft Azure storage outage: when the cloud stops for 11 hours](posts/2026/2026-12-16-azure-storage-outage.md) |
